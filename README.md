@@ -1,6 +1,6 @@
 # Awesome-Zero-Trust-Microsegmentation
 
-# Top Zero Trust Microsegmentation Ecosystem
+## Top Zero Trust Microsegmentation Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on East-West Policy Enforcement, Agentless Segmentation & Self-Hosted Network Security*  
