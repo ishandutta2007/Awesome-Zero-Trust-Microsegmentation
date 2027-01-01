@@ -47,31 +47,31 @@ The standalone Zero Trust microsegmentation market is estimated at **$16.3 billi
 
 ## 🔓 Open-Source GitHub Projects
 
-- **[Tailscale](https://github.com/tailscale/tailscale)** [![GitHub stars](https://img.shields.io/github/stars/tailscale/tailscale?style=social&color=white)](https://github.com/tailscale/tailscale/stargazers)  
+- **[Tailscale](https://github.com/tailscale/tailscale)** [![GitHub_Stars](https://img.shields.io/github/stars/tailscale/tailscale?style=social&color=white)](https://github.com/tailscale/tailscale/stargazers)  
   **WireGuard-based Zero Trust mesh VPN and ACL microsegmentation**—creates an identity-aware peer-to-peer overlay network with declarative ACLs, tag-based workload isolation, and Tailscale SSH without opening inbound firewall ports. **Best for**: teams wanting simple, cross-platform Zero Trust network segmentation across laptops, servers, and cloud VMs.
 
-- **[Istio](https://github.com/istio/istio)** [![GitHub stars](https://img.shields.io/github/stars/istio/istio?style=social&color=white)](https://github.com/istio/istio/stargazers)  
+- **[Istio](https://github.com/istio/istio)** [![GitHub_Stars](https://img.shields.io/github/stars/istio/istio?style=social&color=white)](https://github.com/istio/istio/stargazers)  
   **Service mesh with mTLS and L7 authorization policies**—enforces zero-trust service-to-service microsegmentation using SPIFFE identities, mutual TLS, and fine-grained `AuthorizationPolicy` rules via sidecar or Ambient Mesh. **Best for**: teams wanting application-layer (L7) microsegmentation in Kubernetes.
 
-- **[Isovalent Cilium](https://github.com/cilium/cilium)** [![GitHub stars](https://img.shields.io/github/stars/cilium/cilium?style=social&color=white)](https://github.com/cilium/cilium/stargazers)  
+- **[Isovalent Cilium](https://github.com/cilium/cilium)** [![GitHub_Stars](https://img.shields.io/github/stars/cilium/cilium?style=social&color=white)](https://github.com/cilium/cilium/stargazers)  
   **eBPF-based Kubernetes network security and observability**—**identity-based policy enforcement** through Cilium's datapath; **Hubble** adds the deep visibility needed to understand, validate, and trust policies in real clusters. **Cilium 1.20** implements **ClusterNetworkPolicy (KCNP)** with Admin and Baseline tiers and `fromEntities: cluster-mesh` for multi-cluster policy aggregation. **Best for**: Kubernetes teams wanting identity-based microsegmentation with deep eBPF observability.
 
-- **[Nebula](https://github.com/slackhq/nebula)** [![GitHub stars](https://img.shields.io/github/stars/slackhq/nebula?style=social&color=white)](https://github.com/slackhq/nebula/stargazers)  
+- **[Nebula](https://github.com/slackhq/nebula)** [![GitHub_Stars](https://img.shields.io/github/stars/slackhq/nebula?style=social&color=white)](https://github.com/slackhq/nebula/stargazers)  
   **Scalable overlay networking tool with Zero Trust host-level firewalling**—originally built at Slack, uses mutual-authentication certificates and encrypted Noise Protocol tunnels with group-based firewall rules to segment hosts across any cloud or on-prem network. **Best for**: organizations wanting a self-hosted, lightweight overlay network with built-in microsegmentation.
 
-- **[Linkerd](https://github.com/linkerd/linkerd2)** [![GitHub stars](https://img.shields.io/github/stars/linkerd/linkerd2?style=social&color=white)](https://github.com/linkerd/linkerd2/stargazers)  
+- **[Linkerd](https://github.com/linkerd/linkerd2)** [![GitHub_Stars](https://img.shields.io/github/stars/linkerd/linkerd2?style=social&color=white)](https://github.com/linkerd/linkerd2/stargazers)  
   **Ultralight, security-first Kubernetes service mesh**—provides automatic mTLS, identity-based `AuthorizationPolicy`, and server/route-level traffic segmentation with minimal resource overhead. **Best for**: Kubernetes teams seeking simple, low-overhead L7 microsegmentation.
 
-- **[Tigera Calico](https://github.com/projectcalico/calico)** [![GitHub stars](https://img.shields.io/github/stars/projectcalico/calico?style=social&color=white)](https://github.com/projectcalico/calico/stargazers)  
+- **[Tigera Calico](https://github.com/projectcalico/calico)** [![GitHub_Stars](https://img.shields.io/github/stars/projectcalico/calico?style=social&color=white)](https://github.com/projectcalico/calico/stargazers)  
   **Widely deployed open-source Kubernetes network security platform**—identity-aware, Kubernetes-native microsegmentation with **policy tiers**, **high-performance eBPF data plane**, egress/ingress gateways, DNS-based controls, and **Staged Network Policies** for dry-run validation before enforcement. **Best for**: platform teams running multi-tenant Kubernetes across cloud, on-prem, and edge.
 
-- **[OpenZiti](https://github.com/openziti/ziti)** [![GitHub stars](https://img.shields.io/github/stars/openziti/ziti?style=social&color=white)](https://github.com/openziti/ziti/stargazers)  
+- **[OpenZiti](https://github.com/openziti/ziti)** [![GitHub_Stars](https://img.shields.io/github/stars/openziti/ziti?style=social&color=white)](https://github.com/openziti/ziti/stargazers)  
   **Programmable Zero Trust overlay network and SDKs**—embeds Zero Trust microsegmentation directly into applications or via tunneler agents, eliminating open listening ports and enforcing identity-based service-level access. **Best for**: developers and architects embedding Zero Trust connectivity directly into apps and private networks.
 
-- **[Antrea](https://github.com/antrea-io/antrea)** [![GitHub stars](https://img.shields.io/github/stars/antrea-io/antrea?style=social&color=white)](https://github.com/antrea-io/antrea/stargazers)  
+- **[Antrea](https://github.com/antrea-io/antrea)** [![GitHub_Stars](https://img.shields.io/github/stars/antrea-io/antrea?style=social&color=white)](https://github.com/antrea-io/antrea/stargazers)  
   **Kubernetes CNI and network security powered by Open vSwitch**—provides Kubernetes NetworkPolicy, Antrea-native cluster-wide policies, and L7/egress controls. **Best for**: Kubernetes teams wanting an OVS-based CNI with rich network policy enforcement.
 
-- **[Dwarak18/ZT-MicroSeg](https://github.com/Dwarak18/ZT-MicroSeg)** [![GitHub stars](https://img.shields.io/github/stars/Dwarak18/ZT-MicroSeg?style=social&color=white)](https://github.com/Dwarak18/ZT-MicroSeg/stargazers)  
+- **[Dwarak18/ZT-MicroSeg](https://github.com/Dwarak18/ZT-MicroSeg)** [![GitHub_Stars](https://img.shields.io/github/stars/Dwarak18/ZT-MicroSeg?style=social&color=white)](https://github.com/Dwarak18/ZT-MicroSeg/stargazers)  
   **Proof-of-concept Zero Trust microsegmentation engine**—features **passive device fingerprinting** and behavioral trust scoring to dynamically assign segments without active probing (Linux-only fingerprint agent). **Best for**: researchers exploring behavioral trust scoring—not production deployment.
 
 **Frameworks for building custom systems**: For **multi-tenant Kubernetes microsegmentation with policy tiers**, **Tigera Calico** provides central guardrails, tenant autonomy, eBPF data plane, and staged policies for pre-enforcement validation . For **identity-based Kubernetes policy enforcement with deep observability**, **Isovalent Cilium** provides eBPF datapath enforcement and **Hubble** for validating policies before they break applications . For **agentless legacy/OT/IoT segmentation**, **Zero Networks** deploys in **1 hour**, segments **90%+ in 90 days**, and enforces **network-layer MFA** on systems that cannot run agents—accepting Linux integration caveats . **No open-source project matches Zero Networks' agentless deployment with automated policy generation** or **Illumio's hybrid coverage across data centers, endpoints, containers, and OT**—those are commercial platform capabilities .
